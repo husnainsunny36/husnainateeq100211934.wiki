@@ -1,6 +1,6 @@
 Welcome to My wiki page!
 
-# Feature List
+# Features List
 
 ## List of features required:
 1. Add a new song to the list of songs
@@ -23,13 +23,12 @@ Welcome to My wiki page!
 | Greedy            | Tate Mcrae      | 17         |
 | Dial Drunk        | Noah Kahan      | 41         |
 
-#UML Diagram
 
 ![UML Diagram](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/UML%20diagram.jpg)
 
-#User Diagram
 
 ![User Diagram](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/user%20diagram.jpeg)
+
 
 # Program Design
 
@@ -81,4 +80,6 @@ Welcome to My wiki page!
 ![Exit](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/exit.png)
 
 # Evaluations
-
+I have met all the requirements set at the start of the project.
+Few limitations to the program are it only allows for one playlist to be made, user can only add or remove one song at a time which can be an issue if user wants to add or remove large amounts of songs, the user is also not able to change the name of the song or artist name that has already been stored, however this can be achieved by removing and re adding the song.
+If i were to make this again in future i will try to make the design of the program more attractive and will try to add some more features in it.
