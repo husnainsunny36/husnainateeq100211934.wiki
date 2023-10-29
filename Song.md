@@ -53,8 +53,6 @@ Welcome to My wiki page!
 ## Feature 1
 
 ![Add Song](Add song1.png)
-![Add Song](file:///C:/Users/husna/Pictures/Add%20song2.jpg)
-
 
 ## Feature 2
 
