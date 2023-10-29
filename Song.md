@@ -52,7 +52,7 @@ Welcome to My wiki page!
 
 ## Feature 1
 
-![Add Song](file:///C:/Users/husna/Pictures/Add%20song1.jpg)
+![Add Song](file:Add song1.png)
 ![Add Song](file:///C:/Users/husna/Pictures/Add%20song2.jpg)
 
 
