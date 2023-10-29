@@ -23,6 +23,10 @@ Welcome to My wiki page!
 | Greedy            | Tate Mcrae      | 17         |
 | Dial Drunk        | Noah Kahan      | 41         |
 
+
+![UML Diagram](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/UML%20diagram.jpg)
+![User Diagram](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/user%20diagram.jpeg)
+
 # Program Design
 
 ## Features of the Program:
