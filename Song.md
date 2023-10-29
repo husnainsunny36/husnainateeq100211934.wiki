@@ -52,23 +52,25 @@ Welcome to My wiki page!
 
 ## Feature 1
 
-![Add Song](Add song1.png)
+![Add Song1](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/Add%20song1.png)
+![Add Song2](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/Add%20song2.png)
 
 ## Feature 2
 
-(Add test cases and expected results here)
+![Remove Song1](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/remove%20song1.png)
+![Remove Song2](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/remove%20song2.png)
 
 ## Feature 3
 
-(Add test cases and expected results here)
+![View Full Playlist](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/full%20playlist.png)
 
 ## Feature 4
 
-(Add test cases and expected results here)
+![Play Count](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/playcount.png)
 
 ## Feature 5
 
-(Add test cases and expected results here)
+![Exit](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/exit.png)
 
 # Evaluations
 
