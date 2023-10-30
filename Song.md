@@ -7,6 +7,7 @@ Welcome to My wiki page!
 2. Remove a new song from the list of songs
 3. Print a list of all the songs stored
 4. Print a list of songs over a given number of plays
+5. Exit
 
 ### Song Data
 
