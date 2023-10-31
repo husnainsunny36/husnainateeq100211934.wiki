@@ -30,6 +30,18 @@ Welcome to My wiki page!
 
 ![User Diagram](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/user%20diagram.jpeg)
 
+![Add Song Flow chart](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/add%20song.jpeg)
+
+![Remove Song Flow chart](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/remove%20song.jpeg)
+
+![View Playlist Flow chart](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/view%20playlist.jpeg)
+
+![Playlist Over playcount Flow chart](https://github.com/husnainsunny36/husnainateeq100211934/blob/main/playlist%20with%20playcount.jpeg)
+
+
+
+
+
 
 # Program Design
 
